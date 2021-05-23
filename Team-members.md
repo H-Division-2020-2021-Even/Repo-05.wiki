@@ -1,1 +1,10 @@
-Welcome to the Repo-05 wiki!
+TEAM 05
+SEC:H
+NEED STATEMENT: BIO MIMIC BOT
+
+NAME: SMITHA K V  
+USN: 01fe20bcs087
+ROLL NO: 811
+
+
+
