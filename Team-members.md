@@ -19,3 +19,7 @@ ROLL NO: 861
  Name- Sneha B Patil
  USN - 01fe20bec055
 Roll no -839
+
+NAME:VINAY HEGDE 
+USN: 01fe20bec043
+ROLL NO: 845
