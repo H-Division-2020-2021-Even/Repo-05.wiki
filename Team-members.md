@@ -16,7 +16,7 @@ USN: 01fe20bee013
 ROLL NO: 861
 
 
- Name- Sneha B Patil
+ Name- SNEHA B PATIL
  USN - 01fe20bec055
 Roll no -839
 
