@@ -1,4 +1,3 @@
 
 # BIO MIMIC BOT NEED STATEMENT
-Design a bluetooth controlled Spider bot which can locomate using 4 legs.
-The robot should have ultrasonic sensing functionality.The budget should not exceed Rs 4000.
+An automation and robotics company wanted to conduct the Robothon for Engineering students. For this event, the theme is bio-inspired robotics. Students can build models under this theme, which can resemble bio mechanisms, echolocation, sensitive wings, sustained flights, walking and jumping
