@@ -12,5 +12,5 @@
 |8.|Can it detect objects and move to free space|Yes|Function|
 
 # PROBLEM DEFINITION
-Design a bluetooth controlled Spyder bot which can locomate using 4 legs.The robot should have ultrasonic sensing functionality.The budget should not exceed Rs 4000.
+Design a bluetooth controlled Spyder bot which can locomate using 4 legs.The robot should have ultrasonic sensing functionality.The budget should not exceed Rs 5000.
 
