@@ -11,7 +11,7 @@
 |7.|Can it move on walls|No|Function|
 |8.|Can it detect objects and move to free space|Yes|Function|
 |9.|Battery backup of bot|more than 1hr|Constraint|
-|10.|Limiting Budget for bot|2000 Rs/-|Constraint|
+|10.|Limiting Budget for bot|5000 Rs/-|Constraint|
 |11.|Speed of Bot should be constant or it should vary|It should be controlled by user|Function|
 # PROBLEM DEFINITION
 Design a bluetooth controlled Spyder bot which can locomate using 4 legs.The robot should have ultrasonic sensing functionality.The budget should not exceed Rs 5000.
