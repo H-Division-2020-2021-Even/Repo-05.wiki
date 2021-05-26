@@ -1,4 +1,8 @@
 # SPIDER BOT
+A quadruped robot is a robot with four legs. There are any number of ways a four-legged robot can be designed. The robot we will be building in this  has four legs arranged symmetrically around the body.
+Each leg is actuated by three servos: one for forward/backward movement, one for up/down movement, and one to bend the leg in the middle. This gives the robot three degrees of freedom, allowing it to move in any direction.
+
+
 ![](https://i.ytimg.com/vi/Y8UF3UCQpd4/maxresdefault.jpg)
  |Components required|Mechanism|cost|
  |-------------------|---------|----|
