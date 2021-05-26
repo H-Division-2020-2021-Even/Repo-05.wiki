@@ -7,4 +7,5 @@
  |Ultrasonic sensor|To sense the free space|500|
  |Breadboard|To fix the components|200|
  |Jumper Wires|For connection|200|
+ |Bluetooth module|To control the bot wirelessly|250|
  
