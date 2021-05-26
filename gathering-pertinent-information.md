@@ -4,12 +4,13 @@ Each leg is actuated by three servos: one for forward/backward movement, one for
 
 
 ![](https://i.ytimg.com/vi/Y8UF3UCQpd4/maxresdefault.jpg)
- |Components required|Mechanism|cost|
- |-------------------|---------|----|
+ |Components required|Use|cost|
+ |-------------------|---|----|
  |Arduino uno|Works as controlling center for bot|800|
  |Servo motors|For leg mechanism|200|
  |Ultrasonic sensor|To sense the free space|500|
  |Breadboard|To fix the components|200|
  |Jumper Wires|For connection|200|
  |Bluetooth module|To control the bot wirelessly|250|
+  Power bank|Source for power|500|
  
