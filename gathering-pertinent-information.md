@@ -12,5 +12,5 @@ Each leg is actuated by three servos: one for forward/backward movement, one for
  |Breadboard|To fix the components|200|
  |Jumper Wires|For connection|200|
  |Bluetooth module|To control the bot wirelessly|250|
-  Power bank|Source for power|500|
+ 
  
