@@ -8,3 +8,15 @@
 |4|Crawling mechanism|
 |5|Controlling the bot through wireless mode |
 |6|Bot should vary its speed accordingly|
+
+
+
+
+### ## FUNCTION TREE
+
+|SPIDER BOT|
+|-----|---------|-------|----------------------------|
+|MOVEMENT OF BOT|CASING|OBSTACLE DETECTION|
+|-----|---------|-------|----------------------------|
+|2||||
+|3||||
