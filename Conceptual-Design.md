@@ -1,4 +1,4 @@
-5.1 LIST OF ALL IDENTIFIED FUNCTIONS :
+### 5.1 LIST OF ALL IDENTIFIED FUNCTIONS :
 
 |SL.NO|FUNCTION|
 |-----|--------|
@@ -18,5 +18,3 @@
 |-----|---------|-------|----------------------------|
 |MOVEMENT OF BOT|CASING|OBSTACLE DETECTION|
 |-----|---------|-------|----------------------------|
-|2||||
-|3||||
