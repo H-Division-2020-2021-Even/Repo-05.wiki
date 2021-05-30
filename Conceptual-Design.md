@@ -24,7 +24,7 @@
 ### Blue prints of bot
 |Design|Contributed by|
 |------|--------------|
-|![](smitha .pdf)|Smitha V|
+|https://github.com/H-Division-2020-2021-Even/Repo-05/blob/f434d75f7ce1b4fbf6795b3a185a63ba0e48894a/smitha%20.pdf|Smitha V|
 
 
 
