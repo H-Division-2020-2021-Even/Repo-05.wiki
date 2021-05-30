@@ -17,7 +17,7 @@
 
 
 |MOVEMENT OF BOT|CASING|OBSTACLE DETECTION|
-|-----|---------|-------|----------------------------|
+|-----|---------|-------|----------------------------|_
 |Detect obstacles |Holding parts of the bot|-|
 |Crawling accordingly|-|-|
 
