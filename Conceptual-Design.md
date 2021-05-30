@@ -2,4 +2,9 @@
 
 |SL.NO|FUNCTION|
 |-----|--------|
-|1|detect obstacles|
+|1|Detect obstacles|
+|2|Holding all the parts of the bot tightly.|
+|3|Proper transfer of data internally.|
+|4|Crawling mechanism|
+|5|Controlling the bot through wireless mode |
+|6|Bot should vary its speed accordingly|
