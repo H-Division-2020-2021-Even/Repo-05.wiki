@@ -24,7 +24,7 @@
 ### Blue prints of bot
 |Design|Contributed by|
 |------|--------------|
-
+|smitha .pdf|Smitha V|
 
 
 
