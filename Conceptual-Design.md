@@ -9,7 +9,7 @@
 |5|Controlling the bot through wireless mode |
 |6|Bot should vary its speed accordingly|
 
-https://github.com/H-Division-2020-2021-Even/Repo-05/blob/main/function%20tree.png?raw=true
+![function tree](https://user-images.githubusercontent.com/83591501/120917675-1ef70580-c6ce-11eb-8d8d-7fbc22d1d8b5.png)
 
 
 
