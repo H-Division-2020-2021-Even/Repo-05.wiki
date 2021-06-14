@@ -17,7 +17,7 @@
 ### Identifying Constraints
 |SL.No|Constraints|
 |-----|-----------|
-|1.|The size of machine should be|
+|1.|The size of machine should be 7-7-9 cm|
 |2.|The weight of machine should be|
 |3.|The speed of the bot should  be |
 
