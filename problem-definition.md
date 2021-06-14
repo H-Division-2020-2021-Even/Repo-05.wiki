@@ -22,9 +22,14 @@
 |3.|The speed of the bot should  be 1.02cm/s|
 
 Version 1
+
 Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the speed of the bot should 1.02cm/s.
 
-
+### Identifying function
+|SL.NO|Functions|
+|-----|---------|
+|1.|Movement of bot controlled by remote|
+|2.|Detection of obstacles|
 
 
 # PROBLEM DEFINITION
