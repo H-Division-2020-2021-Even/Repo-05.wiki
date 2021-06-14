@@ -17,6 +17,10 @@
 ### Identifying Constraints
 |SL.No|Constraints|
 |-----|-----------|
+|1.|The size of machine should be|
+|2.|The weight of machine should be|
+|3.|The speed of the bot should  be |
+
 # PROBLEM DEFINITION
 Design a bluetooth controlled Spyder bot which can locomate using 4 legs.The robot should have ultrasonic sensing functionality.The budget should not exceed Rs 5000.
 
