@@ -20,10 +20,11 @@
 |1.|The size of machine should be 7-7-9 cm|
 |2.|The weight of machine should be 1450g|
 |3.|The speed of the bot should  be 1.02cm/s|
+|4.|The cost of preparing the bot should be below Rs 5000|
 
 Version 1
 
-Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the speed of the bot should 1.02cm/s.
+Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the speed of the bot should 1.02cm/s.The budget of the bot should be below 5000.
 
 ### Identifying function
 |SL.NO|Functions|
@@ -39,5 +40,5 @@ Design the bot which should be controlled by remote,should detect obstacles and 
 
 
 # PROBLEM DEFINITION
-Design a bluetooth controlled Spyder bot which can locomate using 4 legs.The robot should have ultrasonic sensing functionality.The budget should not exceed Rs 5000.
+Design a remote controlled Spyder bot of dimensions 7-7-9 cm and weight being 1450g .The robot should detect the obstacle and alert.The budget should not exceed Rs 5000.
 
