@@ -30,6 +30,10 @@ Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the spee
 |-----|---------|
 |1.|Movement of bot controlled by remote|
 |2.|Detection of obstacles|
+|3.|Alert when obstacle is found|
+Version 2
+
+Design the bot which should be controlled by remote,should detect obstacles and also alert when obstacle is found.
 
 
 # PROBLEM DEFINITION
