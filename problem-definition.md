@@ -22,7 +22,9 @@
 |3.|The speed of the bot should  be 1.02cm/s|
 
 Version 1
-Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the speed of the bot should 1.02cm/s
+Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the speed of the bot should 1.02cm/s.
+
+
 
 
 # PROBLEM DEFINITION
