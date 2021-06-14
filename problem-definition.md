@@ -10,9 +10,9 @@
 |6.|Can it transport things on its back?|No|Function|
 |7.|Can it move on walls?|No|Function|
 |8.|Can it detect objects and move to free space?|Yes|Function|
-|9.|What should be the battery backup of bot|more than 1hr?|Constraint|
+|9.|What should be the battery backup of bot?|more than 1hr?|Constraint|
 |10.|What should be the limiting Budget for bot?|5000 Rs/-|Constraint|
-|11.|What should be the speed of Bot should be constant or it should vary|It should be controlled by user?|Function|
+|11.|What should be the speed of Bot should be constant or it should vary?|It should be controlled by user?|Function|
 
 ### Identifying Constraints
 |SL.No|Constraints|
