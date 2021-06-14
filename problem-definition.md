@@ -40,5 +40,5 @@ Design the bot which should be controlled by remote,should detect obstacles and 
 
 
 # PROBLEM DEFINITION
-Design a remote controlled Spyder bot of dimensions 7-7-9 cm and weight being 1450g .The robot should detect the obstacle and alert.The budget should not exceed Rs 5000.
+Design a bio mimic bot which mimics spider controlled by remote of dimensions 7-7-9 cm and weight being 1450g .The robot should detect the obstacle and alert.The budget should not exceed Rs 5000.The bot should move at the speed of 1.02cm/s.
 
