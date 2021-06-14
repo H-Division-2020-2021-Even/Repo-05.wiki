@@ -3,6 +3,7 @@ A quadruped robot is a robot with four legs. There are any number of ways a four
 Each leg is actuated by three servos: one for forward/backward movement, one for up/down movement, and one to bend the leg in the middle. This gives the robot three degrees of freedom, allowing it to move in any direction.
 You will find quadrupeds abundant in nature, because four legs allow for passive stability, or the ability to stay standing without actively adjusting position. The same is true of robots. A four-legged robot is cheaper and simpler than a robot with more legs, yet it can still achieve stability.
 ![](https://i.ytimg.com/vi/soBSp08dsRw/maxresdefault.jpg)
+The parts of the bot will be 3d printed.
 
 ![](https://i.ytimg.com/vi/Y8UF3UCQpd4/maxresdefault.jpg)
  |Components required|Use|cost|
