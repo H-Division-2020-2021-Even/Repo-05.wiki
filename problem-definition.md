@@ -21,6 +21,10 @@
 |2.|The weight of machine should be|
 |3.|The speed of the bot should  be |
 
+Version 1
+Design the bot of size   ,weight of the bot should be    and the speed of the bot should 
+
+
 # PROBLEM DEFINITION
 Design a bluetooth controlled Spyder bot which can locomate using 4 legs.The robot should have ultrasonic sensing functionality.The budget should not exceed Rs 5000.
 
