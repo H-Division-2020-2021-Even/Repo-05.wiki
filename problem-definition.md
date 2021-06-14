@@ -18,11 +18,11 @@
 |SL.No|Constraints|
 |-----|-----------|
 |1.|The size of machine should be 7-7-9 cm|
-|2.|The weight of machine should be|
-|3.|The speed of the bot should  be |
+|2.|The weight of machine should be 1450g|
+|3.|The speed of the bot should  be 1.02cm/s|
 
 Version 1
-Design the bot of size   ,weight of the bot should be    and the speed of the bot should 
+Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the speed of the bot should 1.02cm/s
 
 
 # PROBLEM DEFINITION
