@@ -13,6 +13,8 @@
 |9.|What should be the battery backup of bot|more than 1hr|Constraint|
 |10.|What should be the limiting Budget for bot|5000 Rs/-|Constraint|
 |11.|What should be the speed of Bot should be constant or it should vary|It should be controlled by user|Function|
+
+### Identifying Constraints
 # PROBLEM DEFINITION
 Design a bluetooth controlled Spyder bot which can locomate using 4 legs.The robot should have ultrasonic sensing functionality.The budget should not exceed Rs 5000.
 
