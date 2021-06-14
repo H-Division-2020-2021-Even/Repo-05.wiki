@@ -16,4 +16,8 @@ The parts of the bot will be 3d printed.
  |Jumper Wires|For connection|200|
  |Bluetooth module|To control the bot wirelessly|500|
  |Power source|To provide electricity to bot|
+
+
+
+
  ![](https://content.instructables.com/ORIG/FMC/CV5P/IEB87QH7/FMCCV5PIEB87QH7.jpg?auto=webp&frame=1&width=1024&fit=bounds&md=a43691c0b426b5d5e2289a929680b035)
