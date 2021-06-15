@@ -1,1 +1,1 @@
-.
+Design 1 is selected as it has the max points ie. 22, though its costly but the safety and ease of use cancels the its effect
