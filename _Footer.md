@@ -1,6 +1,6 @@
  ### Design 1 is selected as it has the max points ie. 22, though its costly but the safety and ease of use are prior.
 
-### COMPARING DESIGN 1 WITH WRT DESIGN4(ie. DATUM) :-
+### COMPARING DESIGN 1 WITH WRT DESIGN 4(ie. DATUM) :-
 
 ### 1)Safety is added as the design contains the sensors which detect the obstacles and take decisions accordingly.
 ### 2)Easy to use due to Bluetooth. 
