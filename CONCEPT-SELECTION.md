@@ -7,9 +7,9 @@
 |PORTABILITY|9|0|0|0|default|
 |USE OF STANDARD PARTS|6|+|0|+|default|
 |COST|5|++|0|+|default|  
-|SCORE +||21|8|21||
+|SCORE +||22|8|21||
 |SCORE -||7|0|0||
-|TOTAL||14|8|21||
+|TOTAL||15|8|21||
 
 
 
