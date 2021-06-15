@@ -2,11 +2,11 @@
 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |--------------|-------|---------|---------|--------|--------|
-|SAFETY|8|.|.|.|.| 
-|EASE OF USE|7|.|.|.|.|
-|PORTABILITY|9|.|.|.|.|
-|USE OF STANDARD PARTS|6|.|.|.|.|
-|COST|5|.|.|.|.|  
+|SAFETY|8|-|0|0|default| 
+|EASE OF USE|7|+|0|+|default|
+|PORTABILITY|9|0|0|0|default|
+|USE OF STANDARD PARTS|6|+|0|+|default|
+|COST|5|++|0|+|default|  
 
 
 
