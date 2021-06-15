@@ -22,7 +22,7 @@
 |3.|The speed of the bot should  be 1.02cm/s|
 |4.|The cost of preparing the bot should be below Rs 5000|
 
- ### Version 1
+ ### problem definition Version 1
 
 Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the speed of the bot should 1.02cm/s.The budget of the bot should be below 5000.
 
@@ -34,7 +34,7 @@ Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the spee
 |3.|Alert when obstacle is found|
 
 
-### Version 2
+### problem definition Version 2
 
 Design the bot which should be controlled by remote,should detect obstacles and also alert when obstacle is found.
 
