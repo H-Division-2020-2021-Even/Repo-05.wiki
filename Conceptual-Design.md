@@ -31,6 +31,6 @@
 |https://github.com/H-Division-2020-2021-Even/Repo-05/blob/f434d75f7ce1b4fbf6795b3a185a63ba0e48894a/smitha%20.pdf|Smitha V|
 |https://github.com/H-Division-2020-2021-Even/Repo-05/blob/f90808aa3933baababf78886eb5c87243fb44803/sneha.pdf|Sneha B Patil|
 |https://github.com/H-Division-2020-2021-Even/Repo-05/blob/f90808aa3933baababf78886eb5c87243fb44803/spider%20bot%20.pdf|Abhishek|
-|https://github.com/H-Division-2020-2021-Even/Repo-05/blob/747243ddba3fa1e434ce76ae6169dc780d455cad/spiderbot.pdf|Vinay Hegde|
+|https://github.com/H-Division-2020-2021-Even/Repo-05/blob/main/spiderbot.pdf|Vinay Hegde|
 
 
