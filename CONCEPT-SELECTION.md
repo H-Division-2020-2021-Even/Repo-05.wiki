@@ -8,7 +8,7 @@
 |4|USE OF STANDARD PARTS|6|
 |5|COST|5|
 
-**PUGH CHART**
+**PROJECT SELECTION**
 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |--------------|-------|---------|---------|--------|--------|
