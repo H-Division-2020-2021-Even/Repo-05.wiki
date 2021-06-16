@@ -8,3 +8,4 @@ Fig 2
 
 
 Sources
+https://zdnet4.cbsistatic.com/hub/i/r/2018/04/27/4d8c62a4-a4f2-4c0c-bcb7-1fb76434950e/resize/770xauto/1c2d9f55314a1035ff2dc7abc51fdcf2/snake-robot.jpg
