@@ -5,9 +5,9 @@
 |1|Detect obstacles|
 |2|Holding all the parts of the bot tightly.|
 |3|Movement of legs|
-|4|Crawling |
-|5|Alerts when obstacle detected|
-|6|Bot should vary its speed accordingly|
+
+|4|Alerts when obstacle detected|
+|5|Bot should vary its speed accordingly|
  
 # FUNCTION TREE
 
