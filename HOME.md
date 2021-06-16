@@ -8,5 +8,3 @@ Fig 2
 
 
 Sources
-![](https://th.bing.com/th/id/OIP.tk3K9cQ0-kg4vk1tGIX71gHaFj?pid=ImgDet&rs=1)
-![](https://www.droneaddicts.net/wp-content/uploads/2019/04/Purdue-Insect-Drone.jpg)
