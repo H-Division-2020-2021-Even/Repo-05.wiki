@@ -15,7 +15,7 @@ The parts of the bot will be 3d printed.
  |Breadboard|To fix the components|150|
  |Jumper Wires|For connection|200|
  |Bluetooth module|To control the bot wirelessly|500|
- |Power source|To provide electricity to bot|
+
 
 
 
