@@ -6,7 +6,7 @@
 |2.|What should be the size of the machine|7-7-9 cm|Constraint|
 |3.|What should be the time taken to travel 100cm|98s|Constraint|
 |4.|Is the machine user friendly?|Yes|Objective|
-|5.|Should the machine be automatic or controlled|Bluetooth Controlled?|Objective|
+|5.|Should the machine be automatic or controlled|Bluetooth Controlled|Objective|
 
 
 |6.|Can it detect objects and move to free space|Yes|Function|
