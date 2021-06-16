@@ -5,7 +5,6 @@
 |1|Detect obstacles|
 |2|Holding all the parts of the bot tightly.|
 |3|Movement of legs|
-
 |4|Alerts when obstacle detected|
 |5|Bot should vary its speed accordingly|
  
