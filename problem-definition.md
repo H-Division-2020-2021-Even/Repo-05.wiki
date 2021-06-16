@@ -29,7 +29,7 @@ Design the bot of size 7-7-9 cm  ,weight of the bot should be 1450g and the spee
 ### Identifying function
 |SL.NO|Functions|
 |-----|---------|
-|1.|Movement of bot controlled by remote|
+|1.|controlled movement of bot |
 |2.|Detection of obstacles|
 |3.|Alert when obstacle is found|
 
